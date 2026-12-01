@@ -1,14 +1,14 @@
 {
   "status": "degraded",
-  "generated_at": "2026-11-28T04:17:28+00:00",
-  "market_data_date": "2026-11-27",
-  "expected_market_data_date": "2026-11-27",
+  "generated_at": "2026-12-01T11:14:42+00:00",
+  "market_data_date": "2026-11-30",
+  "expected_market_data_date": "2026-11-30",
   "is_market_data_complete": true,
-  "last_successful_market_date": "2026-11-27",
+  "last_successful_market_date": "2026-11-30",
   "row_count": 150,
   "universe_count": 2499,
   "usable_ticker_count": 2491,
-  "liquid_ticker_count": 2007,
+  "liquid_ticker_count": 2011,
   "failed_ticker_count": 0,
   "failed_tickers_sample": [],
   "quality_excluded_count": 1,
@@ -18,8 +18,8 @@
   "quiet_drift_enabled": true,
   "quiet_drift_status": "success",
   "quiet_drift_csv_file": "quiet_drift.csv",
-  "quiet_drift_archive_file": "archive/quiet_drift_2026-11-27.csv",
-  "quiet_drift_row_count": 14,
+  "quiet_drift_archive_file": "archive/quiet_drift_2026-11-30.csv",
+  "quiet_drift_row_count": 12,
   "quiet_drift_required_column_check": "success",
   "quiet_drift_selection_definition": {
     "population": "liquid pre-selection universe after quality exclusions",
@@ -55,183 +55,181 @@
     "quiet_drift_sector_coverage_min_tail_distance": 0.5,
     "population_tail_boundaries": {
       "sector_relative_63d": {
-        "lower": -0.3497290427930441,
-        "upper": 0.29518779663314365,
-        "valid_count": 2006
+        "lower": -0.3530042927464275,
+        "upper": 0.29533589850498104,
+        "valid_count": 2010
       },
       "sector_relative_126d": {
-        "lower": -0.48809797181838693,
-        "upper": 0.6132626370429368,
-        "valid_count": 1994
+        "lower": -0.47919494958999687,
+        "upper": 0.5328659411617553,
+        "valid_count": 1997
       }
     }
   },
   "quiet_drift_distribution": {
-    "global_tail_count": 4,
+    "global_tail_count": 2,
     "sector_coverage_only_count": 10,
-    "up_count": 10,
+    "up_count": 8,
     "down_count": 4,
     "sector_counts": {
       "Consumer Cyclical": 3,
-      "Real Estate": 2,
       "Financial Services": 2,
       "Consumer Defensive": 2,
+      "Real Estate": 2,
       "Industrials": 1,
-      "Technology": 1,
       "Healthcare": 1,
-      "Basic Materials": 1,
-      "Communication Services": 1
+      "Basic Materials": 1
     },
-    "anchor_63d_count": 13,
+    "anchor_63d_count": 11,
     "anchor_126d_count": 1,
-    "eligible_63d_count": 2005,
+    "eligible_63d_count": 2009,
     "quietness_pass_count": 17
   },
   "universe_distribution": {
     "return_21d": {
-      "p10": -0.21631675508100887,
-      "median": -0.0007506277977945564,
-      "p90": 0.15780320626498684
+      "p10": -0.196054222325599,
+      "median": -0.017199661526342336,
+      "p90": 0.1281656942115479
     },
     "spy_relative_21d": {
-      "p10": -0.15935777439522855,
-      "median": 0.05620835288798576,
-      "p90": 0.21476218695076715
+      "p10": -0.14869017540970064,
+      "median": 0.030164385389556014,
+      "p90": 0.17552974112744624
     },
     "sector_relative_21d": {
-      "p10": -0.17146091644235903,
-      "median": 0.0026417395722964088,
-      "p90": 0.17967462168516224
+      "p10": -0.15295849226002745,
+      "median": -0.0028866044663388157,
+      "p90": 0.1587545801511655
     },
     "return_63d": {
-      "p10": -0.30470446685805025,
-      "median": -0.03939335178833897,
-      "p90": 0.175228130374112
+      "p10": -0.28962328508802493,
+      "median": -0.03765982548196273,
+      "p90": 0.1722380245545561
     },
-    "return_21d_gt_20pct_count": 137,
-    "return_21d_lt_minus_20pct_count": 231,
-    "abs_spy_relative_21d_gt_8pct_count": 1233
+    "return_21d_gt_20pct_count": 102,
+    "return_21d_lt_minus_20pct_count": 199,
+    "abs_spy_relative_21d_gt_8pct_count": 1047
   },
   "sector_distribution": {
     "Basic Materials": {
-      "count": 114,
+      "count": 115,
       "sector_relative_21d": {
-        "p10": -0.21682008241625356,
-        "median": -0.07621725547311314,
-        "p90": 0.08065099798398814
+        "p10": -0.18936716768510214,
+        "median": -0.05441244981796456,
+        "p90": 0.0684930628606792
       },
       "return_63d": {
-        "median": -0.15734611363420498
+        "median": -0.15810786139765365
       }
     },
     "Communication Services": {
-      "count": 82,
+      "count": 80,
       "sector_relative_21d": {
-        "p10": -0.19529945845972108,
-        "median": -0.006520125850443481,
-        "p90": 0.20149942480122507
+        "p10": -0.21737555799497404,
+        "median": -0.04484757434269959,
+        "p90": 0.15272579016686116
       },
       "return_63d": {
-        "median": -0.040438995624565544
+        "median": -0.01296850326238691
       }
     },
     "Consumer Cyclical": {
-      "count": 228,
+      "count": 230,
       "sector_relative_21d": {
-        "p10": -0.14544251946663145,
-        "median": 0.021891506992268273,
-        "p90": 0.18477672507024906
+        "p10": -0.1544621489027378,
+        "median": -0.011650771067033272,
+        "p90": 0.11318323734320307
       },
       "return_63d": {
-        "median": 0.0069997170173689005
+        "median": -0.0014837147482859026
       }
     },
     "Consumer Defensive": {
-      "count": 89,
+      "count": 88,
       "sector_relative_21d": {
-        "p10": -0.1750598017685213,
-        "median": -0.010700374310628424,
-        "p90": 0.09991352812679787
+        "p10": -0.14842559449998263,
+        "median": -5.477854680568939e-05,
+        "p90": 0.11768310942939929
       },
       "return_63d": {
-        "median": 0.02074686461430053
+        "median": 0.008134768645397195
       }
     },
     "Energy": {
-      "count": 114,
+      "count": 115,
       "sector_relative_21d": {
-        "p10": -0.13781891429743173,
-        "median": -0.029967232789467335,
-        "p90": 0.0544738099953006
+        "p10": -0.13909018888234867,
+        "median": -0.02651675225145289,
+        "p90": 0.05362675908047315
       },
       "return_63d": {
-        "median": -0.09555140270048162
+        "median": -0.10450277582843137
       }
     },
     "Financial Services": {
-      "count": 286,
+      "count": 287,
       "sector_relative_21d": {
-        "p10": -0.1436595102854316,
-        "median": -0.02361259529644988,
-        "p90": 0.08449384325046516
+        "p10": -0.12435432598847448,
+        "median": -0.030556673905604792,
+        "p90": 0.07701702648281719
       },
       "return_63d": {
-        "median": -0.06499033966668988
+        "median": -0.06472861294804477
       }
     },
     "Healthcare": {
       "count": 292,
       "sector_relative_21d": {
-        "p10": -0.24141366862375893,
-        "median": -0.008045745289031014,
-        "p90": 0.21286682058193515
+        "p10": -0.20221999970593008,
+        "median": 0.011980878101962245,
+        "p90": 0.2152654636163654
       },
       "return_63d": {
-        "median": 0.012991444743749803
+        "median": 0.01964125942728001
       }
     },
     "Industrials": {
       "count": 296,
       "sector_relative_21d": {
-        "p10": -0.16757019306037424,
-        "median": 0.027743530597828414,
-        "p90": 0.17230197435645067
+        "p10": -0.15891186217343994,
+        "median": 0.01591438187837363,
+        "p90": 0.13911471482670734
       },
       "return_63d": {
-        "median": -0.04335699917861158
+        "median": -0.03919668551167649
       }
     },
     "Real Estate": {
-      "count": 106,
+      "count": 107,
       "sector_relative_21d": {
-        "p10": -0.10411239291421887,
-        "median": -0.0025750733694480665,
-        "p90": 0.08559982805072397
+        "p10": -0.09690308469915833,
+        "median": -0.013109099971509774,
+        "p90": 0.07575547985479654
       },
       "return_63d": {
-        "median": -0.012697965396494593
+        "median": -0.01795837256648547
       }
     },
     "Technology": {
-      "count": 337,
+      "count": 338,
       "sector_relative_21d": {
-        "p10": -0.161510443133696,
-        "median": 0.06326148956020083,
-        "p90": 0.2957614463764726
+        "p10": -0.13354286730122472,
+        "median": 0.05847713891718648,
+        "p90": 0.2533206691044419
       },
       "return_63d": {
-        "median": -0.0857236467156306
+        "median": -0.08571070757806792
       }
     },
     "Utilities": {
       "count": 63,
       "sector_relative_21d": {
-        "p10": -0.08806632407840013,
-        "median": 0.012626710175196454,
-        "p90": 0.06698342974951299
+        "p10": -0.07805075226313198,
+        "median": 0.005427170265983161,
+        "p90": 0.07141580720236046
       },
       "return_63d": {
-        "median": 0.0364607060012081
+        "median": 0.03226779555349979
       }
     }
   },
@@ -240,8 +238,8 @@
   "industry_data_coverage": 0.0,
   "universe_source": "yahoo_screener",
   "csv_file": "latest.csv",
-  "archive_file": "archive/screening_2026-11-27.csv",
-  "last_successful_archive_file": "archive/screening_2026-11-27.csv",
+  "archive_file": "archive/screening_2026-11-30.csv",
+  "last_successful_archive_file": "archive/screening_2026-11-30.csv",
   "latest_csv_updated": true,
   "required_column_check": "success",
   "numeric_validation_status": "success",
@@ -713,13 +711,13 @@
           {
             "date": "2025-12-02 00:00:00",
             "action_type": "split",
-            "close_before": 51.904762268066406,
-            "close_after": 50.59000015258789,
-            "observed_factor": 0.9746697208882623,
-            "raw_close_before": 51.904762268066406,
-            "raw_close_after": 50.59000015258789,
-            "reconstructed_close_before": 49.433106921968005,
-            "reconstructed_close_after": 50.59000015258789,
+            "close_before": 49.43310546875,
+            "close_after": 48.18095016479492,
+            "observed_factor": 0.9746697017700688,
+            "raw_close_before": 49.43310546875,
+            "raw_close_after": 48.18095016479492,
+            "reconstructed_close_before": 47.07914806547619,
+            "reconstructed_close_after": 48.18095016479492,
             "selected_trading_dates": [
               "2025-12-01 00:00:00",
               "2025-12-02 00:00:00"
@@ -2953,9 +2951,9 @@
   "config_version": "2026-07-schema-2.0",
   "config_hash": "ea3f00434f192ce01e61be1dac7dca7e60985abdd04492bfd48674f8f8efcfda",
   "snapshot_manifest": "manifest.json",
-  "market_data_cutoff_at": "2026-11-27T18:00:00+00:00",
+  "market_data_cutoff_at": "2026-11-30T21:00:00+00:00",
   "timezone": "America/New_York",
-  "first_tradable_at": "2026-11-30T14:30:00+00:00",
+  "first_tradable_at": "2026-12-01T14:30:00+00:00",
   "entry_price_status": "pending",
   "entry_price_type": "next_session_open",
   "entry_policy": "next_session_open_after_information_cutoff",
