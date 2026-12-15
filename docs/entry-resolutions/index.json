@@ -440,6 +440,14 @@
       "source_snapshot_id": "snap_24dd5ad42d63f8059a98e4430d604513a349348d790efc3106cbc99f2628621d",
       "record_count": 22,
       "created_at": "2026-12-12T07:39:31.883803+00:00"
+    },
+    "gen_1ec9b4d77f4dd8dac24f1c209d14b680e9ebfddefdf5b56c3c13e24dcd49e859": {
+      "path": "docs/entry-resolutions/gen_1ec9b4d77f4dd8dac24f1c209d14b680e9ebfddefdf5b56c3c13e24dcd49e859/entry_43d84bf2d739b31fcb5f84183f1523efea3ffd8ff8c39e78df1ec96d452cca43.json",
+      "sha256": "9c9d5a33b06387930e1f466b1b47aea76cd0c603231c56fb30f4503a98d5e38c",
+      "entry_resolution_id": "entry_43d84bf2d739b31fcb5f84183f1523efea3ffd8ff8c39e78df1ec96d452cca43",
+      "source_snapshot_id": "snap_2d47ae7bae15b7484da2baad3f42267be69e393c0a8e6a8b51431df899438255",
+      "record_count": 23,
+      "created_at": "2026-12-15T11:58:53.297239+00:00"
     }
   }
 }
