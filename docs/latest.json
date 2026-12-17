@@ -1,14 +1,14 @@
 {
-  "status": "success",
-  "generated_at": "2026-12-15T16:16:31+00:00",
-  "market_data_date": "2026-12-14",
-  "expected_market_data_date": "2026-12-14",
+  "status": "degraded",
+  "generated_at": "2026-12-17T02:51:16+00:00",
+  "market_data_date": "2026-12-16",
+  "expected_market_data_date": "2026-12-16",
   "is_market_data_complete": true,
-  "last_successful_market_date": "2026-12-14",
+  "last_successful_market_date": "2026-12-16",
   "row_count": 150,
-  "universe_count": 2476,
-  "usable_ticker_count": 2471,
-  "liquid_ticker_count": 1965,
+  "universe_count": 2453,
+  "usable_ticker_count": 2446,
+  "liquid_ticker_count": 1966,
   "failed_ticker_count": 0,
   "failed_tickers_sample": [],
   "quality_excluded_count": 1,
@@ -18,8 +18,8 @@
   "quiet_drift_enabled": true,
   "quiet_drift_status": "success",
   "quiet_drift_csv_file": "quiet_drift.csv",
-  "quiet_drift_archive_file": "archive/quiet_drift_2026-12-14.csv",
-  "quiet_drift_row_count": 16,
+  "quiet_drift_archive_file": "archive/quiet_drift_2026-12-16.csv",
+  "quiet_drift_row_count": 13,
   "quiet_drift_required_column_check": "success",
   "quiet_drift_selection_definition": {
     "population": "liquid pre-selection universe after quality exclusions",
@@ -55,219 +55,220 @@
     "quiet_drift_sector_coverage_min_tail_distance": 0.5,
     "population_tail_boundaries": {
       "sector_relative_63d": {
-        "lower": -0.3378119633789616,
-        "upper": 0.3482144620616911,
-        "valid_count": 1962
+        "lower": -0.3366167871527162,
+        "upper": 0.34819543533161584,
+        "valid_count": 1963
       },
       "sector_relative_126d": {
-        "lower": -0.4387485786015883,
-        "upper": 0.5824058150334102,
+        "lower": -0.4388026164412364,
+        "upper": 0.5697502789934057,
         "valid_count": 1954
       }
     }
   },
   "quiet_drift_distribution": {
-    "global_tail_count": 5,
-    "sector_coverage_only_count": 11,
-    "up_count": 8,
+    "global_tail_count": 4,
+    "sector_coverage_only_count": 9,
+    "up_count": 5,
     "down_count": 8,
     "sector_counts": {
       "Consumer Defensive": 3,
-      "Financial Services": 2,
+      "Consumer Cyclical": 2,
       "Real Estate": 2,
-      "Industrials": 2,
+      "Financial Services": 2,
       "Basic Materials": 2,
       "Technology": 1,
-      "Consumer Cyclical": 1,
-      "Communication Services": 1,
-      "Energy": 1,
       "Healthcare": 1
     },
-    "anchor_63d_count": 14,
-    "anchor_126d_count": 2,
-    "eligible_63d_count": 1960,
-    "quietness_pass_count": 52
+    "anchor_63d_count": 13,
+    "anchor_126d_count": 0,
+    "eligible_63d_count": 1961,
+    "quietness_pass_count": 57
   },
   "universe_distribution": {
     "return_21d": {
-      "p10": -0.17601980031578648,
-      "median": -0.04921356460734938,
-      "p90": 0.07142854824926208
+      "p10": -0.17012068793737323,
+      "median": -0.05120820075742577,
+      "p90": 0.10101276888518063
     },
     "spy_relative_21d": {
-      "p10": -0.09718156750413368,
-      "median": 0.029624668204303428,
-      "p90": 0.1502667810609149
+      "p10": -0.11092751668202372,
+      "median": 0.007984970497923738,
+      "p90": 0.16020594014053013
     },
     "sector_relative_21d": {
-      "p10": -0.10401311870765441,
-      "median": 0.006145782573097502,
-      "p90": 0.13056844417146884
+      "p10": -0.10252183837743678,
+      "median": -0.0004045272668896094,
+      "p90": 0.15318458364804216
     },
     "return_63d": {
-      "p10": -0.29980118096716457,
-      "median": -0.04502570720493548,
-      "p90": 0.20769585024262763
+      "p10": -0.3042272480971267,
+      "median": -0.05144060137040263,
+      "p90": 0.1929151970011371
     },
-    "return_21d_gt_20pct_count": 48,
-    "return_21d_lt_minus_20pct_count": 140,
-    "abs_spy_relative_21d_gt_8pct_count": 817
+    "return_21d_gt_20pct_count": 76,
+    "return_21d_lt_minus_20pct_count": 103,
+    "abs_spy_relative_21d_gt_8pct_count": 737
   },
   "sector_distribution": {
     "Basic Materials": {
-      "count": 113,
+      "count": 111,
       "sector_relative_21d": {
-        "p10": -0.13049131121047,
-        "median": -0.03021987474765042,
-        "p90": 0.0692358516254193
+        "p10": -0.09489381275577213,
+        "median": -0.003319271530925927,
+        "p90": 0.08820822413316087
       },
       "return_63d": {
-        "median": -0.1687917333862342
+        "median": -0.1945954076894486
       }
     },
     "Communication Services": {
       "count": 77,
       "sector_relative_21d": {
-        "p10": -0.10010359311933305,
-        "median": 0.013822682926976082,
-        "p90": 0.1553207656801896
+        "p10": -0.11387377718883311,
+        "median": -0.009204304658260387,
+        "p90": 0.1519479486448033
       },
       "return_63d": {
-        "median": 0.019216077815830457
+        "median": 0.014666737239646954
       }
     },
     "Consumer Cyclical": {
-      "count": 218,
+      "count": 219,
       "sector_relative_21d": {
-        "p10": -0.11884280245749737,
-        "median": 0.006143407339439633,
-        "p90": 0.11346741330792413
+        "p10": -0.12258740194656363,
+        "median": -0.017038315481835875,
+        "p90": 0.0759621443415215
       },
       "return_63d": {
-        "median": 0.02439389799366487
+        "median": 0.00720532102159277
       }
     },
     "Consumer Defensive": {
-      "count": 85,
+      "count": 86,
       "sector_relative_21d": {
-        "p10": -0.08418484397677237,
-        "median": -0.003302213763798467,
-        "p90": 0.08331128717675
+        "p10": -0.08768221334954374,
+        "median": -0.0028105852035775203,
+        "p90": 0.11090228340971897
       },
       "return_63d": {
-        "median": 0.050599677167290746
+        "median": 0.028405861273952282
       }
     },
     "Energy": {
       "count": 112,
       "sector_relative_21d": {
-        "p10": -0.10645719243532217,
-        "median": -0.013725473371561714,
-        "p90": 0.08223296601254053
+        "p10": -0.09042319190754161,
+        "median": 0.003263544826296816,
+        "p90": 0.08677855792782778
       },
       "return_63d": {
-        "median": -0.2028031486758034
+        "median": -0.18440314028032428
       }
     },
     "Financial Services": {
-      "count": 292,
+      "count": 293,
       "sector_relative_21d": {
-        "p10": -0.10133101471513026,
-        "median": -0.032379344638736096,
-        "p90": 0.06755306845157506
+        "p10": -0.10161622367941081,
+        "median": -0.028620028919119522,
+        "p90": 0.06700789779309425
       },
       "return_63d": {
-        "median": -0.1415820143795068
+        "median": -0.14610108022143642
       }
     },
     "Healthcare": {
-      "count": 282,
+      "count": 284,
       "sector_relative_21d": {
-        "p10": -0.0959560419356823,
-        "median": 0.04180712240005091,
-        "p90": 0.20054760306713112
+        "p10": -0.05476417381462216,
+        "median": 0.06751295753785258,
+        "p90": 0.2787989560673318
       },
       "return_63d": {
-        "median": 0.03139569694568878
+        "median": 0.02828091828416457
       }
     },
     "Industrials": {
-      "count": 291,
+      "count": 286,
       "sector_relative_21d": {
-        "p10": -0.08863396408643853,
-        "median": 0.00796577031018908,
-        "p90": 0.11415491018375001
+        "p10": -0.08932456685449552,
+        "median": 0.00420915885875589,
+        "p90": 0.1271956967273259
       },
       "return_63d": {
-        "median": 0.00012391149751245223
+        "median": -0.01690592074299374
       }
     },
     "Real Estate": {
       "count": 105,
       "sector_relative_21d": {
-        "p10": -0.056071623657611265,
-        "median": 0.00832247436175182,
-        "p90": 0.05563834664894794
+        "p10": -0.08926138356604096,
+        "median": -0.016935591024029195,
+        "p90": 0.0360377519032376
       },
       "return_63d": {
-        "median": 0.0
+        "median": 0.0015719511702736444
       }
     },
     "Technology": {
-      "count": 327,
+      "count": 329,
       "sector_relative_21d": {
-        "p10": -0.12238149596714822,
-        "median": 0.031852488836521586,
-        "p90": 0.197729783474629
+        "p10": -0.1349438412872318,
+        "median": 0.019378585929453074,
+        "p90": 0.20090942742247975
       },
       "return_63d": {
-        "median": -0.09931401967023057
+        "median": -0.0822248569926678
       }
     },
     "Utilities": {
-      "count": 63,
+      "count": 64,
       "sector_relative_21d": {
-        "p10": -0.06359280881899418,
-        "median": 0.0011213879657556713,
-        "p90": 0.11016897054006929
+        "p10": -0.05754315318487337,
+        "median": -0.004124561175588792,
+        "p90": 0.13846575895109875
       },
       "return_63d": {
-        "median": 0.026790935994621012
+        "median": 0.010997656066162431
       }
     }
   },
-  "data_coverage": 0.997577,
+  "data_coverage": 0.996739,
   "sector_data_coverage": 1.0,
   "industry_data_coverage": 0.0,
   "universe_source": "yahoo_screener",
   "csv_file": "latest.csv",
-  "archive_file": "archive/screening_2026-12-14.csv",
-  "last_successful_archive_file": "archive/screening_2026-12-14.csv",
+  "archive_file": "archive/screening_2026-12-16.csv",
+  "last_successful_archive_file": "archive/screening_2026-12-16.csv",
   "latest_csv_updated": true,
   "required_column_check": "success",
   "numeric_validation_status": "success",
-  "price_adjustment_validation_status": "success",
-  "corporate_action_reconciliation_status": "reconciled",
+  "price_adjustment_validation_status": "degraded",
+  "corporate_action_reconciliation_status": "degraded",
   "corporate_action_reconciliation": {
     "version": "ca-reconciliation-2.0",
-    "status": "reconciled",
+    "status": "degraded",
     "detected_corporate_action_count": 65,
-    "reconciled_corporate_action_count": 65,
-    "unreconciled_corporate_action_count": 0,
-    "unreconciled_ticker_count": 0,
+    "reconciled_corporate_action_count": 64,
+    "unreconciled_corporate_action_count": 1,
+    "unreconciled_ticker_count": 1,
     "unavailable_ticker_count": 0,
-    "total_ticker_count": 2488,
-    "reconciled_ticker_count": 2488,
+    "total_ticker_count": 2465,
+    "reconciled_ticker_count": 2464,
     "unavailable_ratio": 0.0,
-    "unreconciled_ratio": 0.0,
+    "unreconciled_ratio": 0.00040567951318458417,
     "configured_thresholds": {
       "max_unavailable_ratio": 0.05,
       "max_unreconciled_ratio": 0.02,
       "max_unreconciled_tickers": 20
     },
     "unavailable_tickers": [],
-    "unreconciled_tickers": [],
-    "reason_counts": {},
+    "unreconciled_tickers": [
+      "FNF"
+    ],
+    "reason_counts": {
+      "missing_pre_action_price": 1
+    },
     "ticker_details": [
       {
         "ticker": "AD",
@@ -1105,41 +1106,26 @@
       },
       {
         "ticker": "FNF",
-        "status": "reconciled",
-        "reasons": [],
+        "status": "unreconciled",
+        "reasons": [
+          "2025-12-17 00:00:00:missing_pre_action_price"
+        ],
         "detected_count": 1,
-        "reconciled_count": 1,
-        "unreconciled_count": 0,
+        "reconciled_count": 0,
+        "unreconciled_count": 1,
         "action_details": [
           {
             "date": "2025-12-17 00:00:00",
             "action_type": "split",
-            "close_before": 55.40019226074219,
-            "close_after": 55.900001525878906,
-            "observed_factor": 1.009021796581217,
-            "raw_close_before": 55.40019226074219,
-            "raw_close_after": 55.900001525878906,
-            "reconstructed_close_before": 55.40019226074219,
-            "reconstructed_close_after": 55.900001525878906,
-            "selected_trading_dates": [
-              "2025-12-16 00:00:00",
-              "2025-12-17 00:00:00"
-            ],
-            "auto_adjust_requested": false,
-            "auto_adjust_observed": false,
-            "adj_close_available": true,
-            "declared_split_ratio": 1.037,
-            "distribution_amount": null,
-            "source_price_basis": "split_adjusted",
-            "expected_factor": 0.9643201542912248,
-            "expected_raw_factor": 0.9643201542912248,
-            "reconciliation_method": "observed_factor_basis_classification",
-            "classification_reason": "close_continuous_across_declared_split",
-            "status": "reconciled"
+            "status": "unreconciled",
+            "source_price_basis": "unknown",
+            "reconciliation_method": "adjacent_trading_date_selection",
+            "classification_reason": "missing_price_around_action_date",
+            "selected_trading_dates": []
           }
         ],
         "source_price_basis": [
-          "split_adjusted"
+          "unknown"
         ],
         "auto_adjust_requested": false
       },
@@ -2822,16 +2808,34 @@
     "fallback_failed_count": 0,
     "fallback_elapsed_seconds": 0.0,
     "provider_error_reason_counts": {},
-    "unreconciled_details": [],
-    "adjusted_price_continuity_check": "passed"
+    "unreconciled_details": [
+      {
+        "ticker": "FNF",
+        "reasons": [
+          "2025-12-17 00:00:00:missing_pre_action_price"
+        ],
+        "actions": [
+          {
+            "date": "2025-12-17 00:00:00",
+            "action_type": "split",
+            "status": "unreconciled",
+            "source_price_basis": "unknown",
+            "reconciliation_method": "adjacent_trading_date_selection",
+            "classification_reason": "missing_price_around_action_date",
+            "selected_trading_dates": []
+          }
+        ]
+      }
+    ],
+    "adjusted_price_continuity_check": "degraded"
   },
   "schema_version": "2.0",
   "config_version": "2026-07-schema-2.0",
   "config_hash": "ea3f00434f192ce01e61be1dac7dca7e60985abdd04492bfd48674f8f8efcfda",
   "snapshot_manifest": "manifest.json",
-  "market_data_cutoff_at": "2026-12-14T21:00:00+00:00",
+  "market_data_cutoff_at": "2026-12-16T21:00:00+00:00",
   "timezone": "America/New_York",
-  "first_tradable_at": "2026-12-15T14:30:00+00:00",
+  "first_tradable_at": "2026-12-17T14:30:00+00:00",
   "entry_price_status": "pending",
   "entry_price_type": "next_session_open",
   "entry_policy": "next_session_open_after_information_cutoff",
