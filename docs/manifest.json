@@ -1,8 +1,8 @@
 {
   "manifest_schema_version": "2.0",
-  "snapshot_id": "snap_591928fbeed775be11ff123c860ce8c41db6c0999c38718ff6a9db6e200f4d83",
-  "generation_id": "gen_50a56d081fa7507faf3fa36deb9e6e7c4434a9cddfd9c9b4e1db600381613aa2",
-  "snapshot_path": "generations/2026-12-16/gen_50a56d081fa7507faf3fa36deb9e6e7c4434a9cddfd9c9b4e1db600381613aa2/snapshot.json",
-  "snapshot_sha256": "f5826faa6f928d888c8f437ff8da3bb4e31d23f13605553c6dab9767f59edbb1",
-  "updated_at": "2026-12-17T02:51:16+00:00"
+  "snapshot_id": "snap_6a7c2337117f3d6c2378fb32c34fb9214c3f545fd19a990b291a6b01131d0fc9",
+  "generation_id": "gen_2e8c7f52fc61e15cc2e3bd53c2dc02b6e144ede4e8d70c66876e181e2f80fb56",
+  "snapshot_path": "generations/2026-12-21/gen_2e8c7f52fc61e15cc2e3bd53c2dc02b6e144ede4e8d70c66876e181e2f80fb56/snapshot.json",
+  "snapshot_sha256": "b8b2894504c0c78bf74e1add73a6d687191c023437225599759ebd07b8ae8bdc",
+  "updated_at": "2026-12-22T03:33:41+00:00"
 }
