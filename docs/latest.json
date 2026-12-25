@@ -1,23 +1,25 @@
 {
   "status": "success",
-  "generated_at": "2026-12-22T03:33:41+00:00",
-  "market_data_date": "2026-12-21",
-  "expected_market_data_date": "2026-12-21",
+  "generated_at": "2026-12-25T02:50:02+00:00",
+  "market_data_date": "2026-12-24",
+  "expected_market_data_date": "2026-12-24",
   "is_market_data_complete": true,
-  "last_successful_market_date": "2026-12-21",
+  "last_successful_market_date": "2026-12-24",
   "row_count": 150,
-  "universe_count": 2477,
-  "usable_ticker_count": 2471,
-  "liquid_ticker_count": 2000,
+  "universe_count": 2482,
+  "usable_ticker_count": 2476,
+  "liquid_ticker_count": 1971,
   "failed_ticker_count": 0,
   "failed_tickers_sample": [],
-  "quality_excluded_count": 0,
-  "quality_excluded_tickers": [],
+  "quality_excluded_count": 1,
+  "quality_excluded_tickers": [
+    "AGLT"
+  ],
   "quiet_drift_enabled": true,
   "quiet_drift_status": "success",
   "quiet_drift_csv_file": "quiet_drift.csv",
-  "quiet_drift_archive_file": "archive/quiet_drift_2026-12-21.csv",
-  "quiet_drift_row_count": 11,
+  "quiet_drift_archive_file": "archive/quiet_drift_2026-12-24.csv",
+  "quiet_drift_row_count": 14,
   "quiet_drift_required_column_check": "success",
   "quiet_drift_selection_definition": {
     "population": "liquid pre-selection universe after quality exclusions",
@@ -53,192 +55,194 @@
     "quiet_drift_sector_coverage_min_tail_distance": 0.5,
     "population_tail_boundaries": {
       "sector_relative_63d": {
-        "lower": -0.3443202259532861,
-        "upper": 0.3762176729251922,
-        "valid_count": 1997
+        "lower": -0.34272684304843687,
+        "upper": 0.39450664553300396,
+        "valid_count": 1968
       },
       "sector_relative_126d": {
-        "lower": -0.42463821832243603,
-        "upper": 0.5823407087874843,
-        "valid_count": 1988
+        "lower": -0.4527523123552085,
+        "upper": 0.5301105350043983,
+        "valid_count": 1962
       }
     }
   },
   "quiet_drift_distribution": {
-    "global_tail_count": 1,
-    "sector_coverage_only_count": 10,
-    "up_count": 5,
-    "down_count": 6,
+    "global_tail_count": 2,
+    "sector_coverage_only_count": 12,
+    "up_count": 9,
+    "down_count": 5,
     "sector_counts": {
       "Technology": 2,
-      "Real Estate": 2,
       "Financial Services": 2,
-      "Healthcare": 1,
+      "Communication Services": 2,
+      "Healthcare": 2,
+      "Real Estate": 1,
       "Consumer Defensive": 1,
       "Basic Materials": 1,
+      "Utilities": 1,
       "Energy": 1,
-      "Communication Services": 1
+      "Industrials": 1
     },
-    "anchor_63d_count": 11,
-    "anchor_126d_count": 0,
-    "eligible_63d_count": 1995,
-    "quietness_pass_count": 29
+    "anchor_63d_count": 13,
+    "anchor_126d_count": 1,
+    "eligible_63d_count": 1966,
+    "quietness_pass_count": 34
   },
   "universe_distribution": {
     "return_21d": {
-      "p10": -0.09893060125177644,
-      "median": 0.012885851115026492,
-      "p90": 0.19196833568744884
+      "p10": -0.09650283938001625,
+      "median": 0.013197512197477224,
+      "p90": 0.17923726584164146
     },
     "spy_relative_21d": {
-      "p10": -0.12073621603942686,
-      "median": -0.008919763672623926,
-      "p90": 0.17016272089979842
+      "p10": -0.12634500290375494,
+      "median": -0.016644651326261473,
+      "p90": 0.14939510231790276
     },
     "sector_relative_21d": {
-      "p10": -0.10997737435037618,
-      "median": -0.00360387937780271,
-      "p90": 0.16807589442710638
+      "p10": -0.1177536410268214,
+      "median": -0.007969446489019094,
+      "p90": 0.15274675572235408
     },
     "return_63d": {
-      "p10": -0.286216428101483,
-      "median": -0.02052551594212526,
-      "p90": 0.221232968506249
+      "p10": -0.2663645189847653,
+      "median": 0.003364770702908082,
+      "p90": 0.25352660636483404
     },
-    "return_21d_gt_20pct_count": 187,
-    "return_21d_lt_minus_20pct_count": 32,
-    "abs_spy_relative_21d_gt_8pct_count": 800
+    "return_21d_gt_20pct_count": 181,
+    "return_21d_lt_minus_20pct_count": 25,
+    "abs_spy_relative_21d_gt_8pct_count": 824
   },
   "sector_distribution": {
     "Basic Materials": {
-      "count": 111,
+      "count": 108,
       "sector_relative_21d": {
-        "p10": -0.07319310409045021,
-        "median": 0.029441090000829395,
-        "p90": 0.11467017398653245
+        "p10": -0.07255925463759104,
+        "median": 0.048250388512443565,
+        "p90": 0.14695953405690468
       },
       "return_63d": {
-        "median": -0.16163758721930754
+        "median": -0.11456596834603366
       }
     },
     "Communication Services": {
-      "count": 78,
+      "count": 77,
       "sector_relative_21d": {
-        "p10": -0.13688923594774186,
-        "median": -0.042562803133101346,
-        "p90": 0.14416848113973466
+        "p10": -0.15565741330141794,
+        "median": -0.044038779815592566,
+        "p90": 0.19595279114632835
       },
       "return_63d": {
-        "median": 0.07748045419561933
+        "median": 0.08437899881414457
       }
     },
     "Consumer Cyclical": {
-      "count": 221,
+      "count": 219,
       "sector_relative_21d": {
-        "p10": -0.14144385481245692,
-        "median": -0.026610635712281172,
-        "p90": 0.10889363356292003
+        "p10": -0.16550732388972103,
+        "median": -0.031587744537613816,
+        "p90": 0.09678273010266751
       },
       "return_63d": {
-        "median": 0.03335976471905333
+        "median": 0.05878085077286532
       }
     },
     "Consumer Defensive": {
-      "count": 87,
+      "count": 86,
       "sector_relative_21d": {
-        "p10": -0.09076316499669208,
-        "median": 0.00443688269355158,
-        "p90": 0.12983975011489776
+        "p10": -0.07464117035123485,
+        "median": 0.012334843122696615,
+        "p90": 0.12447285610444281
       },
       "return_63d": {
-        "median": 0.02782596589545383
+        "median": 0.054695300716556816
       }
     },
     "Energy": {
       "count": 113,
       "sector_relative_21d": {
-        "p10": -0.08232591213298927,
-        "median": 0.008887163980747181,
-        "p90": 0.11009308546951208
+        "p10": -0.06795620863558618,
+        "median": 0.021846607389379935,
+        "p90": 0.12885400142893227
       },
       "return_63d": {
-        "median": -0.08753885977507248
+        "median": -0.06278460028748678
       }
     },
     "Financial Services": {
-      "count": 295,
+      "count": 293,
       "sector_relative_21d": {
-        "p10": -0.12686375600992283,
-        "median": -0.03524195291947407,
-        "p90": 0.06337751469004232
+        "p10": -0.12439768704800613,
+        "median": -0.03722921821272707,
+        "p90": 0.06087961578457241
       },
       "return_63d": {
-        "median": -0.11340276182451259
+        "median": -0.09115781723342592
       }
     },
     "Healthcare": {
-      "count": 293,
+      "count": 285,
       "sector_relative_21d": {
-        "p10": -0.05079774324978512,
-        "median": 0.05099875520268227,
-        "p90": 0.24956796563325365
+        "p10": -0.07051436660970825,
+        "median": 0.03582228034835311,
+        "p90": 0.17451507647074635
       },
       "return_63d": {
-        "median": 0.03305054932127749
+        "median": 0.07457911473659862
       }
     },
     "Industrials": {
-      "count": 290,
+      "count": 287,
       "sector_relative_21d": {
-        "p10": -0.09156485817951968,
-        "median": -0.00113023976268678,
-        "p90": 0.15597718794273413
+        "p10": -0.1032238178381395,
+        "median": -0.006843638232710836,
+        "p90": 0.16577644398970334
       },
       "return_63d": {
-        "median": 0.01650432523309353
+        "median": 0.03243876375909327
       }
     },
     "Real Estate": {
-      "count": 109,
+      "count": 107,
       "sector_relative_21d": {
-        "p10": -0.08311138761819381,
-        "median": -0.010892658015521084,
-        "p90": 0.07358026828992666
+        "p10": -0.08737365412593245,
+        "median": -0.03028006661357563,
+        "p90": 0.049967587526502925
       },
       "return_63d": {
-        "median": 0.012456768688700492
+        "median": 0.048214283129390356
       }
     },
     "Technology": {
-      "count": 339,
+      "count": 333,
       "sector_relative_21d": {
-        "p10": -0.13436896659298606,
-        "median": 0.004313672179327099,
-        "p90": 0.24271136908209803
+        "p10": -0.15387058887802665,
+        "median": -0.01521161554950523,
+        "p90": 0.261016763079039
       },
       "return_63d": {
-        "median": -0.05278365071478219
+        "median": -0.06187935907023945
       }
     },
     "Utilities": {
-      "count": 64,
+      "count": 63,
       "sector_relative_21d": {
-        "p10": -0.05170204423349404,
-        "median": -0.009136624577392671,
-        "p90": 0.18355275673297158
+        "p10": -0.058150282825212216,
+        "median": -0.008883130019251895,
+        "p90": 0.18611446959883834
       },
       "return_63d": {
-        "median": 0.057382157609806694
+        "median": 0.09196824666433856
       }
     }
   },
-  "data_coverage": 0.997578,
+  "data_coverage": 0.99718,
   "sector_data_coverage": 1.0,
   "industry_data_coverage": 0.0,
   "universe_source": "yahoo_screener",
   "csv_file": "latest.csv",
-  "archive_file": "archive/screening_2026-12-21.csv",
-  "last_successful_archive_file": "archive/screening_2026-12-21.csv",
+  "archive_file": "archive/screening_2026-12-24.csv",
+  "last_successful_archive_file": "archive/screening_2026-12-24.csv",
   "latest_csv_updated": true,
   "required_column_check": "success",
   "numeric_validation_status": "success",
@@ -247,13 +251,13 @@
   "corporate_action_reconciliation": {
     "version": "ca-reconciliation-2.0",
     "status": "reconciled",
-    "detected_corporate_action_count": 63,
-    "reconciled_corporate_action_count": 63,
+    "detected_corporate_action_count": 62,
+    "reconciled_corporate_action_count": 62,
     "unreconciled_corporate_action_count": 0,
     "unreconciled_ticker_count": 0,
     "unavailable_ticker_count": 0,
-    "total_ticker_count": 2489,
-    "reconciled_ticker_count": 2489,
+    "total_ticker_count": 2494,
+    "reconciled_ticker_count": 2494,
     "unavailable_ratio": 0.0,
     "unreconciled_ratio": 0.0,
     "configured_thresholds": {
@@ -565,6 +569,46 @@
             "source_price_basis": "split_adjusted",
             "expected_factor": 0.7980845969672786,
             "expected_raw_factor": 0.7980845969672786,
+            "reconciliation_method": "observed_factor_basis_classification",
+            "classification_reason": "close_continuous_across_declared_split",
+            "status": "reconciled"
+          }
+        ],
+        "source_price_basis": [
+          "split_adjusted"
+        ],
+        "auto_adjust_requested": false
+      },
+      {
+        "ticker": "AVRX",
+        "status": "reconciled",
+        "reasons": [],
+        "detected_count": 1,
+        "reconciled_count": 1,
+        "unreconciled_count": 0,
+        "action_details": [
+          {
+            "date": "2026-12-14 00:00:00",
+            "action_type": "split",
+            "close_before": 21.059999465942383,
+            "close_after": 20.149999618530273,
+            "observed_factor": 0.956790129606426,
+            "raw_close_before": 21.059999465942383,
+            "raw_close_after": 20.149999618530273,
+            "reconstructed_close_before": 21.059999465942383,
+            "reconstructed_close_after": 20.149999618530273,
+            "selected_trading_dates": [
+              "2026-12-11 00:00:00",
+              "2026-12-14 00:00:00"
+            ],
+            "auto_adjust_requested": false,
+            "auto_adjust_observed": false,
+            "adj_close_available": true,
+            "declared_split_ratio": 0.3333333333333333,
+            "distribution_amount": null,
+            "source_price_basis": "split_adjusted",
+            "expected_factor": 3.0,
+            "expected_raw_factor": 3.0,
             "reconciliation_method": "observed_factor_basis_classification",
             "classification_reason": "close_continuous_across_declared_split",
             "status": "reconciled"
@@ -2573,86 +2617,6 @@
         "auto_adjust_requested": false
       },
       {
-        "ticker": "TOP",
-        "status": "reconciled",
-        "reasons": [],
-        "detected_count": 1,
-        "reconciled_count": 1,
-        "unreconciled_count": 0,
-        "action_details": [
-          {
-            "date": "2026-08-03 00:00:00",
-            "action_type": "split",
-            "close_before": 10.300000190734863,
-            "close_after": 10.520000457763672,
-            "observed_factor": 1.0213592488305685,
-            "raw_close_before": 10.300000190734863,
-            "raw_close_after": 10.520000457763672,
-            "reconstructed_close_before": 10.300000190734863,
-            "reconstructed_close_after": 10.520000457763672,
-            "selected_trading_dates": [
-              "2026-07-31 00:00:00",
-              "2026-08-03 00:00:00"
-            ],
-            "auto_adjust_requested": false,
-            "auto_adjust_observed": false,
-            "adj_close_available": true,
-            "declared_split_ratio": 0.2,
-            "distribution_amount": null,
-            "source_price_basis": "split_adjusted",
-            "expected_factor": 5.0,
-            "expected_raw_factor": 5.0,
-            "reconciliation_method": "observed_factor_basis_classification",
-            "classification_reason": "close_continuous_across_declared_split",
-            "status": "reconciled"
-          }
-        ],
-        "source_price_basis": [
-          "split_adjusted"
-        ],
-        "auto_adjust_requested": false
-      },
-      {
-        "ticker": "TPL",
-        "status": "reconciled",
-        "reasons": [],
-        "detected_count": 1,
-        "reconciled_count": 1,
-        "unreconciled_count": 0,
-        "action_details": [
-          {
-            "date": "2025-12-23 00:00:00",
-            "action_type": "split",
-            "close_before": 302.79998779296875,
-            "close_after": 297.3299865722656,
-            "observed_factor": 0.9819352660461694,
-            "raw_close_before": 302.79998779296875,
-            "raw_close_after": 297.3299865722656,
-            "reconstructed_close_before": 302.79998779296875,
-            "reconstructed_close_after": 297.3299865722656,
-            "selected_trading_dates": [
-              "2025-12-22 00:00:00",
-              "2025-12-23 00:00:00"
-            ],
-            "auto_adjust_requested": false,
-            "auto_adjust_observed": false,
-            "adj_close_available": true,
-            "declared_split_ratio": 3.0,
-            "distribution_amount": null,
-            "source_price_basis": "split_adjusted",
-            "expected_factor": 0.3333333333333333,
-            "expected_raw_factor": 0.3333333333333333,
-            "reconciliation_method": "observed_factor_basis_classification",
-            "classification_reason": "close_continuous_across_declared_split",
-            "status": "reconciled"
-          }
-        ],
-        "source_price_basis": [
-          "split_adjusted"
-        ],
-        "auto_adjust_requested": false
-      },
-      {
         "ticker": "TR",
         "status": "reconciled",
         "reasons": [],
@@ -2745,9 +2709,9 @@
   "config_version": "2026-07-schema-2.0",
   "config_hash": "ea3f00434f192ce01e61be1dac7dca7e60985abdd04492bfd48674f8f8efcfda",
   "snapshot_manifest": "manifest.json",
-  "market_data_cutoff_at": "2026-12-21T21:00:00+00:00",
+  "market_data_cutoff_at": "2026-12-24T18:00:00+00:00",
   "timezone": "America/New_York",
-  "first_tradable_at": "2026-12-22T14:30:00+00:00",
+  "first_tradable_at": "2026-12-28T14:30:00+00:00",
   "entry_price_status": "pending",
   "entry_price_type": "next_session_open",
   "entry_policy": "next_session_open_after_information_cutoff",
