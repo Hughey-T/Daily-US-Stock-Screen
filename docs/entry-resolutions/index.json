@@ -488,6 +488,14 @@
       "source_snapshot_id": "snap_934b62c5a7152253d6ea5ab1437f1c2ce2bbf9935084a132bf05e69d7f9a5c86",
       "record_count": 20,
       "created_at": "2026-12-29T00:09:50.235928+00:00"
+    },
+    "gen_96781e07a7c0da6552e4289f250f945ccdc1d9b21a3d5fac0df1137eabed95da": {
+      "path": "docs/entry-resolutions/gen_96781e07a7c0da6552e4289f250f945ccdc1d9b21a3d5fac0df1137eabed95da/entry_6dd2f08268b4733f5a4c9fb8b4bd1242f314ce183fe65765cdf9c2c39ca5c4d5.json",
+      "sha256": "d11a13a62e2b59e7ecea6a69103773db7bd67ff98d49736263e17bc7f328da76",
+      "entry_resolution_id": "entry_6dd2f08268b4733f5a4c9fb8b4bd1242f314ce183fe65765cdf9c2c39ca5c4d5",
+      "source_snapshot_id": "snap_a12fdacf97d06aaa8c94c702fbe5d4afa619c43a140e6505dd15dd56bbd7ea71",
+      "record_count": 22,
+      "created_at": "2026-12-29T21:48:53.732997+00:00"
     }
   }
 }
